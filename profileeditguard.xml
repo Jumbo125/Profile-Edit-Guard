@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+  <name>PLG_SYSTEM_PROFILEEDITGUARD</name>
+  <author>Rottmann</author>
+  <authorEmail>andreas@rottmanninfo.at</authorEmail>
+  <authorUrl>https://www.rottmanninfo.at</authorUrl>
+  <creationDate>2026-07</creationDate>
+  <copyright>(C) 2026 Rottmann</copyright>
+  <license>GNU Affero General Public License version 3 or later; see LICENSE</license>
+  <version>1.0.1</version>
+  <description>PLG_SYSTEM_PROFILEEDITGUARD_XML_DESCRIPTION</description>
+  <namespace path="src">Rottmann\Plugin\System\Profileeditguard</namespace>
+  <files>
+    <folder plugin="profileeditguard">services</folder>
+    <folder>src</folder>
+    <folder>language</folder>
+  </files>
+  <config>
+    <fields name="params">
+      <fieldset name="basic" addfieldprefix="Rottmann\Plugin\System\Profileeditguard\Field">
+        <field name="blockedusers" type="blockedusers" label="PLG_SYSTEM_PROFILEEDITGUARD_FIELD_BLOCKEDUSERS_LABEL" description="PLG_SYSTEM_PROFILEEDITGUARD_FIELD_BLOCKEDUSERS_DESC" multiple="true" layout="joomla.form.field.list-fancy-select" />
+      </fieldset>
+    </fields>
+  </config>
+</extension>
